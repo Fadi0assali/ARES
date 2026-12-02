@@ -1,0 +1,9 @@
+name: dns_records
+version: "0.1.0"
+category: dns
+mode: passive
+description: Résout les noms de domaine en adresses IP (A/AAAA) via le résolveur système.
+consumes: [domain]
+produces: [ip]
+after: [crtsh]
+timeout: 120

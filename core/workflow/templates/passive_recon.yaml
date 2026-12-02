@@ -1,0 +1,5 @@
+name: passive_recon
+description: Reconnaissance passive — sous-domaines via CT logs puis résolution DNS.
+plugins:
+  - crtsh
+  - dns_records

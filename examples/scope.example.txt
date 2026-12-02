@@ -1,0 +1,4 @@
+# Replace with domains explicitly listed in your authorized program scope.
+example.com
+*.example.com
+!admin.example.com

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ares"
+version = "1.0.0"
+description = "Plateforme modulaire de reconnaissance et de cartographie de surface d'attaque, pilotée par le scope."
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+api = ["fastapi>=0.110", "uvicorn>=0.27"]
+
+[project.scripts]
+ares = "cli:main"
+
+[tool.setuptools]
+py-modules = ["cli"]
+
+[tool.setuptools.packages.find]
+include = ["config*", "core*", "sdk*", "scope*", "storage*", "security*", "reports*", "plugins*", "intelligence*", "ai*", "api*", "dashboard*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+
+[tool.setuptools.package-data]
+config = ["policies/*.yaml"]
+core = ["workflow/templates/*.yaml"]
+plugins = ["**/manifest.yaml", "**/plugin.py"]
+dashboard = ["public/*.html"]

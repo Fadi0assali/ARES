@@ -1,0 +1,3 @@
+name: default
+allowed_modes: [passive]
+max_rps: 5

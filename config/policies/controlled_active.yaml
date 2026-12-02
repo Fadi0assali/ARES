@@ -1,0 +1,5 @@
+name: controlled_active
+allowed_modes: [passive, active]
+require_authorization_for_active: true   # autorisation écrite valide obligatoire
+require_approval_for_active: true        # confirmation humaine par plugin actif
+max_rps: 2

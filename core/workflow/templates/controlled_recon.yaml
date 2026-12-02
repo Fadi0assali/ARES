@@ -1,0 +1,5 @@
+name: controlled_recon
+description: Reconnaissance contrôlée — nécessite la politique controlled_active (autorisation + approbation). Aucun plugin actif n'est encore livré ; étendre ici.
+plugins:
+  - crtsh
+  - dns_records

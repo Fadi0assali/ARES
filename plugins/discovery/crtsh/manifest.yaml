@@ -1,0 +1,8 @@
+name: crtsh
+version: "0.1.0"
+category: discovery
+mode: passive
+description: Découverte de sous-domaines via les journaux Certificate Transparency (crt.sh).
+consumes: [domain]
+produces: [domain]
+timeout: 90

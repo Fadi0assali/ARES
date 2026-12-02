@@ -1,0 +1,9 @@
+name: wayback_urls
+version: "1.0.0"
+category: discovery
+mode: passive
+description: Passive historical URL discovery via the Internet Archive CDX API
+consumes: [domain]
+produces: [url]
+after: [crtsh]
+timeout: 45

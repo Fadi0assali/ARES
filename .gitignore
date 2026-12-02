@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.egg-info/
+data/projects/*.db
+data/logs/*
+data/evidence/*
+data/screenshots/*
+data/cache/*
+data/exports/*
+reports/generated/*
+!**/.gitkeep
+
+ARES/

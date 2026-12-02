@@ -1,0 +1,12 @@
+"""Types d'événements publiés sur le bus."""
+
+RUN_STARTED = "run.started"
+RUN_FINISHED = "run.finished"
+TASK_STARTED = "task.started"
+TASK_FINISHED = "task.finished"
+TASK_FAILED = "task.failed"
+TASK_DENIED = "task.denied"
+TASK_SKIPPED = "task.skipped"
+ASSET_DISCOVERED = "asset.discovered"
+ASSET_OUT_OF_SCOPE = "asset.out_of_scope"
+FINDING_CREATED = "finding.created"

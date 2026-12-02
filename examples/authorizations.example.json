@@ -1,0 +1,10 @@
+[
+  {
+    "program": "Example authorized security program",
+    "authorized_by": "security@example.com",
+    "valid_from": "2026-01-01T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "reference": "replace-with-the-program-policy-reference",
+    "targets": ["example.com", "*.example.com"]
+  }
+]
